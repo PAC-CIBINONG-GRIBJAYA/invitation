@@ -10,8 +10,8 @@
   <meta property="og:type" content="website" />
   <meta property="og:title" content="Undangan Pelantikan &amp; Pengukuhan — PAC Cibinong GRIB JAYA" />
   <meta property="og:description" content="Penyerahan Surat Ketetapan, Pelantikan &amp; Pengukuhan Pengurus PAC Cibinong GRIB JAYA — Selasa, 5 Januari 2027, 14.00 WIB." />
-  <meta property="og:url" content="https://apptronindonesia.github.io/Blog-Undangan/pac-cibinong-grib-jaya/" />
-  <meta property="og:image" content="https://apptronindonesia.github.io/Blog-Undangan/pac-cibinong-grib-jaya/logo-pac-cibinong.png" />
+  <meta property="og:url" content="https://pac-cibinong-gribjaya.github.io/invitation/" />
+  <meta property="og:image" content="https://pac-cibinong-gribjaya.github.io/invitation/logo-pac-cibinong.png" />
 
   <link rel="icon" type="image/png" href="logo-pac-cibinong.png" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -546,16 +546,18 @@
       display: none;
     }
 
-    /* Video YouTube */
+    /* Video YouTube Shorts (Rasio Vertikal 9:16) */
     .video-frame {
       position: relative;
       width: 100%;
-      aspect-ratio: 16 / 9;
+      max-width: 340px;
+      aspect-ratio: 9 / 16;
       border-radius: var(--radius-md);
       overflow: hidden;
       background: #000;
       border: 1px solid var(--border);
-      margin: 14px 0 16px;
+      margin: 16px auto 20px;
+      box-shadow: 0 12px 32px rgba(0, 0, 0, 0.55);
     }
 
     .video-frame iframe {
@@ -762,7 +764,7 @@
       <div class="divider-line" aria-hidden="true"></div>
       <div class="guest-box">
         <span>Kepada Yth.</span>
-        <strong id="guest-name">Anggota PAC CIBINONG</strong>
+        <strong id="guest-name">Seluruh Anggota PAC CIBINONG GRIB JAYA</strong>
       </div>
       <button type="button" class="btn btn-primary" id="open-invitation-btn">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
@@ -784,7 +786,7 @@
     </svg>
   </button>
 
-  <!-- Audio latar di-host lokal dari file "Bangkit PAC CIBINONG.m4a" (Google Drive memblokir pemutaran lintas-domain via CORP same-site) -->
+  <!-- Audio latar lokal -->
   <audio id="bg-music" loop preload="metadata" src="bangkit-pac-cibinong.m4a"></audio>
 
   <!-- KONTEN UTAMA -->
@@ -800,7 +802,7 @@
     <section class="card" aria-labelledby="sambutan-title">
       <div class="eyebrow">Assalamualaikum Wr. Wb.</div>
       <h2 id="sambutan-title">Undangan Resmi</h2>
-      <p>Dengan penuh rasa syukur dan hormat, kami mengundang <span class="highlight-gold" id="greeting-recipient">Anggota PAC CIBINONG</span> untuk hadir dalam acara:</p>
+      <p>Dengan penuh rasa syukur dan hormat, kami mengundang <span class="highlight-gold" id="greeting-recipient">Seluruh Anggota PAC CIBINONG GRIB JAYA</span> untuk hadir dalam acara:</p>
       <p><span class="highlight">Penyerahan Surat Ketetapan, Pelantikan &amp; Pengukuhan Pengurus PAC Cibinong GRIB JAYA</span>.</p>
       <p>Kehadiran serta dukungan seluruh anggota dan rekan-rekan sangat berarti demi mempererat tali silaturahmi, kekompakan, dan soliditas organisasi kita bersama.</p>
 
@@ -882,7 +884,7 @@
       <p id="countdown-note">Acara telah dimulai atau telah berlangsung. Terima kasih atas kehadiran Anda.</p>
     </section>
 
-    <!-- VIDEO & MUSIK -->
+    <!-- VIDEO SHORTS & MUSIK -->
     <section class="card" aria-labelledby="video-title">
       <div class="eyebrow">Dokumentasi &amp; Lagu</div>
       <h2 id="video-title">JAYA PAC Cibinong GRIB JAYA</h2>
@@ -890,7 +892,7 @@
 
       <div class="video-frame">
         <iframe
-          src="https://www.youtube.com/embed/Ab6T_18E3ho?rel=0"
+          src="https://www.youtube.com/embed/2ucYtqv1elA?rel=0"
           title="JAYA PAC CIBINONG GRIB JAYA"
           loading="lazy"
           allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
@@ -898,7 +900,7 @@
         ></iframe>
       </div>
 
-      <a class="btn btn-primary" id="youtube-ext-link" href="https://youtu.be/Ab6T_18E3ho?is=s0GtAhtNd7OTizUR" target="_blank" rel="noopener noreferrer">
+      <a class="btn btn-primary" id="youtube-ext-link" href="https://youtube.com/shorts/2ucYtqv1elA?si=hqXtry2TQ7R0l9I-" target="_blank" rel="noopener noreferrer">
         <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
           <path d="M23.5 6.2a3 3 0 0 0-2.1-2.1C19.5 3.6 12 3.6 12 3.6s-7.5 0-9.4.5A3 3 0 0 0 .5 6.2 31.2 31.2 0 0 0 0 12a31.2 31.2 0 0 0 .5 5.8 3 3 0 0 0 2.1 2.1c1.9.5 9.4.5 9.4.5s7.5 0 9.4-.5a3 3 0 0 0 2.1-2.1A31.2 31.2 0 0 0 24 12a31.2 31.2 0 0 0-.5-5.8ZM9.6 15.6V8.4L15.8 12l-6.2 3.6Z" />
         </svg>
